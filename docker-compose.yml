@@ -4,7 +4,7 @@ services:
     image: postgres:17
     container_name: auladockercontainer
     environment:
-      POSTGRES_DB: posto
+      POSTGRES_DB: postox
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: postgres
     ports:
